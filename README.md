@@ -45,6 +45,9 @@ Vibration Signal (Simulated / External Dataset)
 - The initial project scope uses **simulated vibration signals** generated in MATLAB for controlled DSP demonstration.
 - If testing with external real-world UAV datasets (e.g., *DronePropB* or *UAV-Realistic-Fault-Dataset*), keep large raw files out of Git and place only a small sample or download link inside `data/`.
 
+## Datset
+-Dataset for drone propeller fault detection is available at https://data.mendeley.com/datasets/xkvfjmm8zg/1
+
 ## References
 
 1. A. V. Oppenheim and R. W. Schafer, *Discrete-Time Signal Processing*, 3rd ed., Pearson, 2010.
